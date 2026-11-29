@@ -1,41 +1,48 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   SPDX-FileCopyrightText: 2026 Alex Huber <dev.flu7x@gmail.com>
   SPDX-License-Identifier: CC0-1.0
  -->
-
 <component type="desktop-application">
   <id>org.kde.maki</id>
-
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-
   <name>Maki</name>
-
+  <name xml:lang="ca">Maki</name>
+  <name xml:lang="nl">Maki</name>
+  <name xml:lang="pt-BR">Maki</name>
+  <name xml:lang="uk">Maki</name>
   <summary>Quick file previewer</summary>
-  
-  
+  <summary xml:lang="ca">Previsualitzador ràpid de fitxers</summary>
+  <summary xml:lang="nl">Snelle bestandsvoorbeeldweergave</summary>
+  <summary xml:lang="pt-BR">Visualizador rápido de arquivos</summary>
+  <summary xml:lang="uk">Швидкий засіб перегляду вмісту файлів</summary>
   <description>
     <p>
       Preview files and open them in the default app if desired.
     </p>
+    <p xml:lang="ca">Previsualitza els fitxers i els obre a l'aplicació predeterminada si es desitja.</p>
+    <p xml:lang="nl">Bekijk een voorbeeld van bestanden en open ze desgewenst in de standaardtoepassing.</p>
+    <p xml:lang="pt-BR">Visualize arquivos e, se desejar, abra-os no aplicativo padrão.</p>
+    <p xml:lang="uk">Попередній перегляд вмісту файлів і відкриття файлів у типовій програмі, якщо потрібно.</p>
   </description>
   <project_group>KDE</project_group>
   <developer id="org.kde">
     <name translate="no">KDE</name>
     <url>https://kde.org</url>
   </developer>
-
   <url type="homepage">https://apps.kde.org/maki</url>
   <url type="bugtracker">https://bugs.kde.org/enter_bug.cgi?product=maki</url>
   <url type="vcs-browser">https://invent.kde.org/system/maki</url>
-  
   <launchable type="desktop-id">org.kde.maki.desktop</launchable>
   <screenshots>
     <screenshot type="default">
       <image>https://cdn.kde.org/screenshots/maki/maki.png</image>
       <caption>Maki previewing an image for Dolphin</caption>
+      <caption xml:lang="ca">El Maki previsualitzant una imatge per al Dolphin</caption>
+      <caption xml:lang="nl">Maki bekijkt een voorvertoning van een afbeelding voor Dolphin</caption>
+      <caption xml:lang="pt-BR">Maki visualizando uma imagem para o Dolphin</caption>
+      <caption xml:lang="uk">Попередній перегляд зображення у Maki для Dolphin</caption>
     </screenshot>
   </screenshots>
 </component>
