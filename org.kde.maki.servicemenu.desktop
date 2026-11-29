@@ -11,3 +11,7 @@ MimeType=all/allfiles
 Exec=qdbus org.kde.maki /maki showFile "%u"
 Icon=org.kde.maki
 Name=Quick Preview
+Name[ca]=Vista prèvia ràpida
+Name[nl]=Quick Preview
+Name[pt_BR]=Visualização rápida
+Name[uk]=Швидкий попередній перегляд
