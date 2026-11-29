@@ -1,0 +1,91 @@
+# Translation of maki.po to Catalan
+# Copyright (C) 2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+#
+# SPDX-FileCopyrightText: 2026 Josep M. Ferrer <txemaq@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: maki\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-11-28 10:06+0100\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Josep M. Ferrer"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "txemaq@gmail.com"
+
+#: main.cpp:36
+#, kde-format
+msgctxt "@title"
+msgid "Maki"
+msgstr "Maki"
+
+#: main.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "Quick File Previewer"
+msgstr "Previsualitzador ràpid de fitxers"
+
+#: main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maki contributors"
+msgstr "Col·laboradors del Maki"
+
+#: main.cpp:43
+#, kde-format
+msgctxt "@label"
+msgid "Creator"
+msgstr "Creador"
+
+#: main.cpp:44
+#, kde-format
+msgctxt "@label"
+msgid "Author"
+msgstr "Autor"
+
+#: main.cpp:45
+#, kde-format
+msgctxt "@label"
+msgid "App Icon Design"
+msgstr "Disseny de les icones de l'aplicació"
+
+#: main.cpp:55
+#, kde-format
+msgid "Starts Maki in the background. Doesn't show a window"
+msgstr "Inicia el Maki en segon pla. No mostra cap finestra"
+
+#: main.cpp:56
+#, kde-format
+msgid "Shows a preview window for the specified file"
+msgstr "Mostra una finestra de vista prèvia del fitxer especificat"
+
+#: main.cpp:57
+#, kde-format
+msgid "Replaces the Maki process with a new one"
+msgstr "Substitueix el procés del Maki per un de nou"
+
+#: qml/DocumentPreview.qml:187
+#, kde-format
+msgid "Loading..."
+msgstr "S'està carregant..."
+
+#: qml/HeaderBar.qml:37
+#, kde-format
+msgid "Open in %1"
+msgstr "Obre en el %1"
