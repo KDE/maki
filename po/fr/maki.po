@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: maki\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-11-29 04:32+0000\n"
+"Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
+"Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: main.cpp:36
+#, kde-format
+msgctxt "@title"
+msgid "Maki"
+msgstr ""
+
+#: main.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "Quick File Previewer"
+msgstr ""
+
+#: main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maki contributors"
+msgstr ""
+
+#: main.cpp:43
+#, kde-format
+msgctxt "@label"
+msgid "Creator"
+msgstr ""
+
+#: main.cpp:44
+#, kde-format
+msgctxt "@label"
+msgid "Author"
+msgstr ""
+
+#: main.cpp:45
+#, kde-format
+msgctxt "@label"
+msgid "App Icon Design"
+msgstr ""
+
+#: main.cpp:55
+#, kde-format
+msgid "Starts Maki in the background. Doesn't show a window"
+msgstr ""
+
+#: main.cpp:56
+#, kde-format
+msgid "Shows a preview window for the specified file"
+msgstr ""
+
+#: main.cpp:57
+#, kde-format
+msgid "Replaces the Maki process with a new one"
+msgstr ""
+
+#: qml/DocumentPreview.qml:187
+#, kde-format
+msgid "Loading..."
+msgstr ""
+
+#: qml/HeaderBar.qml:37
+#, kde-format
+msgid "Open in %1"
+msgstr ""
