@@ -9,11 +9,13 @@
   <project_license>GPL-3.0-or-later</project_license>
   <name>Maki</name>
   <name xml:lang="ca">Maki</name>
+  <name xml:lang="ka">Maki</name>
   <name xml:lang="nl">Maki</name>
   <name xml:lang="pt-BR">Maki</name>
   <name xml:lang="uk">Maki</name>
   <summary>Quick file previewer</summary>
   <summary xml:lang="ca">Previsualitzador ràpid de fitxers</summary>
+  <summary xml:lang="ka">ფაილების სწრაფი გადახედვის პროგრამა</summary>
   <summary xml:lang="nl">Snelle bestandsvoorbeeldweergave</summary>
   <summary xml:lang="pt-BR">Visualizador rápido de arquivos</summary>
   <summary xml:lang="uk">Швидкий засіб перегляду вмісту файлів</summary>
@@ -22,6 +24,7 @@
       Preview files and open them in the default app if desired.
     </p>
     <p xml:lang="ca">Previsualitza els fitxers i els obre a l'aplicació predeterminada si es desitja.</p>
+    <p xml:lang="ka">გადახედეთ ფაილებს და გახსენით ისინი ნაგულისხმევ პროგრამაში, თუ ეს გსურთ.</p>
     <p xml:lang="nl">Bekijk een voorbeeld van bestanden en open ze desgewenst in de standaardtoepassing.</p>
     <p xml:lang="pt-BR">Visualize arquivos e, se desejar, abra-os no aplicativo padrão.</p>
     <p xml:lang="uk">Попередній перегляд вмісту файлів і відкриття файлів у типовій програмі, якщо потрібно.</p>
@@ -40,6 +43,7 @@
       <image>https://cdn.kde.org/screenshots/maki/maki.png</image>
       <caption>Maki previewing an image for Dolphin</caption>
       <caption xml:lang="ca">El Maki previsualitzant una imatge per al Dolphin</caption>
+      <caption xml:lang="ka">Maki - გამოსახულებების გადახედვის პროგრამა Dolphin-ისთვის</caption>
       <caption xml:lang="nl">Maki bekijkt een voorvertoning van een afbeelding voor Dolphin</caption>
       <caption xml:lang="pt-BR">Maki visualizando uma imagem para o Dolphin</caption>
       <caption xml:lang="uk">Попередній перегляд зображення у Maki для Dolphin</caption>
