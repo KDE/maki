@@ -4,20 +4,24 @@
 [Desktop Entry]
 Name=Maki
 Name[ca]=Maki
+Name[es]=Maki
 Name[ka]=Maki
 Name[nl]=Maki
 Name[pt_BR]=Maki
 Name[sl]=Maki
 Name[tr]=Maki
 Name[uk]=Maki
+Name[zh_CN]=Maki 文件预览工具
 Comment=Quick file previewer
 Comment[ca]=Previsualitzador ràpid de fitxers
+Comment[es]=Vista previa rápida de archivos
 Comment[ka]=ფაილების სწრაფი გადახედვის პროგრამა
 Comment[nl]=Snelle bestandsvoorbeeldweergave
 Comment[pt_BR]=Visualizador rápido de arquivos
 Comment[sl]=Hitri predoglednik datoteke
 Comment[tr]=Tez dosya ön izleyicisi
 Comment[uk]=Швидкий засіб перегляду вмісту файлів
+Comment[zh_CN]=快速文件预览工具
 Exec=maki
 Icon=maki
 Type=Application
