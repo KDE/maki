@@ -9,31 +9,37 @@
   <project_license>GPL-3.0-or-later</project_license>
   <name>Maki</name>
   <name xml:lang="ca">Maki</name>
+  <name xml:lang="es">Maki</name>
   <name xml:lang="ka">Maki</name>
   <name xml:lang="nl">Maki</name>
   <name xml:lang="pt-BR">Maki</name>
   <name xml:lang="sl">Maki</name>
   <name xml:lang="tr">Maki</name>
   <name xml:lang="uk">Maki</name>
+  <name xml:lang="zh-CN">Maki 文件预览工具</name>
   <summary>Quick file previewer</summary>
   <summary xml:lang="ca">Previsualitzador ràpid de fitxers</summary>
+  <summary xml:lang="es">Vista previa rápida de archivos</summary>
   <summary xml:lang="ka">ფაილების სწრაფი გადახედვის პროგრამა</summary>
   <summary xml:lang="nl">Snelle bestandsvoorbeeldweergave</summary>
   <summary xml:lang="pt-BR">Visualizador rápido de arquivos</summary>
   <summary xml:lang="sl">Hitri predoglednik datoteke</summary>
   <summary xml:lang="tr">Tez dosya ön izleyicisi</summary>
   <summary xml:lang="uk">Швидкий засіб перегляду вмісту файлів</summary>
+  <summary xml:lang="zh-CN">快速文件预览工具</summary>
   <description>
     <p>
       Preview files and open them in the default app if desired.
     </p>
     <p xml:lang="ca">Previsualitza els fitxers i els obre a l'aplicació predeterminada si es desitja.</p>
+    <p xml:lang="es">Muestra una vista previa de los archivos y los abre en la aplicación predeterminada, si se solicita</p>
     <p xml:lang="ka">გადახედეთ ფაილებს და გახსენით ისინი ნაგულისხმევ პროგრამაში, თუ ეს გსურთ.</p>
     <p xml:lang="nl">Bekijk een voorbeeld van bestanden en open ze desgewenst in de standaardtoepassing.</p>
     <p xml:lang="pt-BR">Visualize arquivos e, se desejar, abra-os no aplicativo padrão.</p>
     <p xml:lang="sl">Predoglejte si datoteke in jih po želji odprite v privzeti aplikaciji.</p>
     <p xml:lang="tr">Dosyaları ön izleyin ve istenirse onları varsayılan uygulama ile açın.</p>
     <p xml:lang="uk">Попередній перегляд вмісту файлів і відкриття файлів у типовій програмі, якщо потрібно.</p>
+    <p xml:lang="zh-CN">预览文件和按需使用默认应用打开文件。</p>
   </description>
   <project_group>KDE</project_group>
   <developer id="org.kde">
@@ -49,12 +55,14 @@
       <image>https://cdn.kde.org/screenshots/maki/maki.png</image>
       <caption>Maki previewing an image for Dolphin</caption>
       <caption xml:lang="ca">El Maki previsualitzant una imatge per al Dolphin</caption>
+      <caption xml:lang="es">Maki mostrando una vista previa para Dolphin</caption>
       <caption xml:lang="ka">Maki - გამოსახულებების გადახედვის პროგრამა Dolphin-ისთვის</caption>
       <caption xml:lang="nl">Maki bekijkt een voorvertoning van een afbeelding voor Dolphin</caption>
       <caption xml:lang="pt-BR">Maki visualizando uma imagem para o Dolphin</caption>
       <caption xml:lang="sl">Maki prikazuje predogled slike za Dolphin</caption>
       <caption xml:lang="tr">Maki, Dolphin için bir görseli ön izletiyor</caption>
       <caption xml:lang="uk">Попередній перегляд зображення у Maki для Dolphin</caption>
+      <caption xml:lang="zh-CN">Maki 正在为 Dolphin 文件管理器显示图像预览</caption>
     </screenshot>
   </screenshots>
 </component>
