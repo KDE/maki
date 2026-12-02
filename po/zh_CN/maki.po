@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kdeorg\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-12-01 16:27\n"
+"Last-Translator: \n"
+"Language-Team: Chinese Simplified\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /kf6-trunk/messages/maki/maki.pot\n"
+"X-Crowdin-File-ID: 60779\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Tyson Tan"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "tds00@qq.com"
+
+#: main.cpp:36
+#, kde-format
+msgctxt "@title"
+msgid "Maki"
+msgstr "Maki 文件预览工具"
+
+#: main.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "Quick File Previewer"
+msgstr "快速文件预览工具"
+
+#: main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maki contributors"
+msgstr "Maki 贡献者"
+
+#: main.cpp:43
+#, kde-format
+msgctxt "@label"
+msgid "Creator"
+msgstr "项目创始人"
+
+#: main.cpp:44
+#, kde-format
+msgctxt "@label"
+msgid "Author"
+msgstr "作者"
+
+#: main.cpp:45
+#, kde-format
+msgctxt "@label"
+msgid "App Icon Design"
+msgstr "应用图标设计"
+
+#: main.cpp:55
+#, kde-format
+msgid "Starts Maki in the background. Doesn't show a window"
+msgstr "启动 Maki 到后台，不显示窗口"
+
+#: main.cpp:56
+#, kde-format
+msgid "Shows a preview window for the specified file"
+msgstr "显示指定文件的预览窗口"
+
+#: main.cpp:57
+#, kde-format
+msgid "Replaces the Maki process with a new one"
+msgstr "新建并替换已有 Maki 进程"
+
+#: qml/DocumentPreview.qml:187
+#, kde-format
+msgid "Loading..."
+msgstr "正在加载..."
+
+#: qml/HeaderBar.qml:37
+#, kde-format
+msgid "Open in %1"
+msgstr "用 %1 打开"
