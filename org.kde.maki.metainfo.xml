@@ -17,6 +17,7 @@
   <name xml:lang="tr">Maki</name>
   <name xml:lang="uk">Maki</name>
   <name xml:lang="zh-CN">Maki 文件预览工具</name>
+  <name xml:lang="zh-TW">Maki</name>
   <summary>Quick file previewer</summary>
   <summary xml:lang="ca">Previsualitzador ràpid de fitxers</summary>
   <summary xml:lang="es">Vista previa rápida de archivos</summary>
@@ -27,6 +28,7 @@
   <summary xml:lang="tr">Tez dosya ön izleyicisi</summary>
   <summary xml:lang="uk">Швидкий засіб перегляду вмісту файлів</summary>
   <summary xml:lang="zh-CN">快速文件预览工具</summary>
+  <summary xml:lang="zh-TW">快速檔案預覽工具</summary>
   <description>
     <p>
       Preview files and open them in the default app if desired.
@@ -40,6 +42,7 @@
     <p xml:lang="tr">Dosyaları ön izleyin ve istenirse onları varsayılan uygulama ile açın.</p>
     <p xml:lang="uk">Попередній перегляд вмісту файлів і відкриття файлів у типовій програмі, якщо потрібно.</p>
     <p xml:lang="zh-CN">预览文件和按需使用默认应用打开文件。</p>
+    <p xml:lang="zh-TW">預覽檔案，需要時在預設應用程式開啟。</p>
   </description>
   <project_group>KDE</project_group>
   <developer id="org.kde">
@@ -63,6 +66,7 @@
       <caption xml:lang="tr">Maki, Dolphin için bir görseli ön izletiyor</caption>
       <caption xml:lang="uk">Попередній перегляд зображення у Maki для Dolphin</caption>
       <caption xml:lang="zh-CN">Maki 正在为 Dolphin 文件管理器显示图像预览</caption>
+      <caption xml:lang="zh-TW">Maki 正在為 Dolphin 預覽一張影像</caption>
     </screenshot>
   </screenshots>
 </component>
