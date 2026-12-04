@@ -47,7 +47,7 @@ public:
 private:
     KArchive *createArchive(const QString &filePath);
     void populateArchiveModel(QStandardItem *parent, const KArchiveDirectory *dir);
-    qint64 getDirSize(const KArchiveDirectory *dir);
+    qint64 dirSize(const KArchiveDirectory *dir);
 
 private:
     QString m_fileSize{QStringLiteral("Placeholder")};

@@ -86,7 +86,7 @@ int main(int argc, char *argv[])
             if (parser.isSet(daemonOption)) {
                 manager->setVisible(false);
             } else if (parser.isSet(previewOption)) {
-                manager->setURL(QUrl::fromUserInput(parser.value(previewOption)));
+                manager->setUrl(QUrl::fromUserInput(parser.value(previewOption)));
             } else if (parser.isSet(replaceOption)) {
                 qDebug() << "Replacing process";
             } else {

@@ -26,10 +26,6 @@ MpvItem::MpvItem(QQuickItem *parent)
 
 void MpvItem::loadFile(const QUrl &url)
 {
-    // Q_EMIT setProperty(QStringLiteral("keep-open"), QStringLiteral("always"));
-
-    // setPropertyBlocking(QStringLiteral("start"), QString::number(0));
-
     setPropertyBlocking(QStringLiteral("mute"), true);
 
     Q_EMIT command(QStringList() << QStringLiteral("loadfile") << url.toLocalFile());
@@ -39,17 +35,17 @@ void MpvItem::loadFile(const QUrl &url)
     setPropertyBlocking(QStringLiteral("mute"), m_mute);
 }
 
-int MpvItem::getVideoWidth() const
+int MpvItem::videoWidth() const
 {
     return m_videoWidth;
 }
 
-int MpvItem::getVideoHeight() const
+int MpvItem::videoHeight() const
 {
     return m_videoHeight;
 }
 
-bool MpvItem::getPause() const
+bool MpvItem::pause() const
 {
     return m_pause;
 }
@@ -65,7 +61,7 @@ void MpvItem::setPause(bool pause)
     Q_EMIT pauseChanged();
 }
 
-bool MpvItem::getMute() const
+bool MpvItem::mute() const
 {
     return m_mute;
 }
@@ -81,7 +77,7 @@ void MpvItem::setMute(bool mute)
     Q_EMIT muteChanged();
 }
 
-int MpvItem::getVolume() const
+int MpvItem::volume() const
 {
     return m_volume;
 }
@@ -97,7 +93,7 @@ void MpvItem::setVolume(int volume)
     Q_EMIT volumeChanged();
 }
 
-double MpvItem::getPosition() const
+double MpvItem::position() const
 {
     return m_position;
 }
@@ -113,17 +109,17 @@ void MpvItem::setPosition(double position)
     Q_EMIT positionChanged();
 }
 
-double MpvItem::getDuration() const
+double MpvItem::duration() const
 {
     return m_duration;
 }
 
-QString MpvItem::getCurrentTimecode() const
+QString MpvItem::currentTimecode() const
 {
     return m_currentTimecode;
 }
 
-QString MpvItem::getEndTimecode() const
+QString MpvItem::endTimecode() const
 {
     return m_endTimecode;
 }

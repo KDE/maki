@@ -20,10 +20,10 @@ class MAKILIB_EXPORT WindowManager : public QObject
     QML_ELEMENT
     QML_SINGLETON
 
-    Q_PROPERTY(bool visible READ getVisible WRITE setVisible NOTIFY visibleChanged)
+    Q_PROPERTY(bool visible READ visible WRITE setVisible NOTIFY visibleChanged)
     Q_PROPERTY(HandlerUtils::HandlerKey fileKey READ fileKey NOTIFY fileKeyChanged)
-    Q_PROPERTY(QUrl url READ getURL WRITE setURL NOTIFY urlChanged)
-    Q_PROPERTY(QString fileName READ getFileName NOTIFY fileNameChanged)
+    Q_PROPERTY(QUrl url READ url WRITE setUrl NOTIFY urlChanged)
+    Q_PROPERTY(QString fileName READ fileName NOTIFY fileNameChanged)
     Q_PROPERTY(QString defaultAppName READ defaultAppName NOTIFY defaultAppNameChanged)
     Q_PROPERTY(QString defaultAppIcon READ defaultAppIcon NOTIFY defaultAppIconChanged)
     Q_PROPERTY(PreviewHandler *activeHandler READ activeHandler NOTIFY activeHandlerChanged)
@@ -32,15 +32,15 @@ public:
     explicit WindowManager(QObject *parent = nullptr);
 
 public:
-    bool getVisible() const;
+    bool visible() const;
     void setVisible(bool visible);
     Q_SIGNAL void visibleChanged();
 
-    QUrl getURL() const;
-    void setURL(const QUrl &url);
+    QUrl url() const;
+    void setUrl(const QUrl &url);
     Q_SIGNAL void urlChanged();
 
-    QString getFileName() const;
+    QString fileName() const;
     Q_SIGNAL void fileNameChanged();
 
     QString defaultAppName() const;

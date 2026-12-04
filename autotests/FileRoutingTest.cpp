@@ -20,7 +20,7 @@ void FileRoutingTest::testRouting()
     QFETCH(HandlerUtils::HandlerKey, expectedHandlerKey);
 
     WindowManager windowManager;
-    windowManager.setURL(QUrl::fromLocalFile(fileName));
+    windowManager.setUrl(QUrl::fromLocalFile(fileName));
 
     QVERIFY2(windowManager.fileKey() == expectedHandlerKey, "File is routed to the wrong handler");
 }

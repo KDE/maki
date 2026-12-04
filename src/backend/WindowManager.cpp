@@ -26,7 +26,7 @@ WindowManager::WindowManager(QObject *parent)
     initHandlers();
 }
 
-bool WindowManager::getVisible() const
+bool WindowManager::visible() const
 {
     return m_visible;
 }
@@ -37,12 +37,12 @@ void WindowManager::setVisible(bool visible)
     Q_EMIT visibleChanged();
 }
 
-QUrl WindowManager::getURL() const
+QUrl WindowManager::url() const
 {
     return m_url;
 }
 
-void WindowManager::setURL(const QUrl &url)
+void WindowManager::setUrl(const QUrl &url)
 {
     releaseResources();
 
@@ -82,7 +82,7 @@ void WindowManager::setURL(const QUrl &url)
     }
 }
 
-QString WindowManager::getFileName() const
+QString WindowManager::fileName() const
 {
     return m_url.fileName();
 }

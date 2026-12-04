@@ -20,7 +20,7 @@ DBusInterface::DBusInterface(WindowManager *windowManager, QObject *parent)
 void DBusInterface::showFile(QString url)
 {
     if (m_windowManager) {
-        m_windowManager->setURL(QUrl::fromUserInput(url));
+        m_windowManager->setUrl(QUrl::fromUserInput(url));
     } else {
         qDebug() << "Failed to access window Manager!";
     }

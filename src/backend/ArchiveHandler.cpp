@@ -202,7 +202,7 @@ void ArchiveHandler::populateArchiveModel(QStandardItem *parent, const KArchiveD
 
         if (entry->isDirectory()) {
             const KArchiveDirectory *dir = static_cast<const KArchiveDirectory *>(entry);
-            item->setData(QLocale::system().formattedDataSize(getDirSize(dir), 1), Qt::StatusTipRole);
+            item->setData(QLocale::system().formattedDataSize(dirSize(dir), 1), Qt::StatusTipRole);
             populateArchiveModel(item, dir);
         }
 
@@ -215,7 +215,7 @@ void ArchiveHandler::populateArchiveModel(QStandardItem *parent, const KArchiveD
     }
 }
 
-qint64 ArchiveHandler::getDirSize(const KArchiveDirectory *dir)
+qint64 ArchiveHandler::dirSize(const KArchiveDirectory *dir)
 {
     if (!dir) {
         return 0;
@@ -232,7 +232,7 @@ qint64 ArchiveHandler::getDirSize(const KArchiveDirectory *dir)
                 size += file->size();
             }
         } else if (entry->isDirectory()) {
-            size += getDirSize(static_cast<const KArchiveDirectory *>(entry));
+            size += dirSize(static_cast<const KArchiveDirectory *>(entry));
         }
     }
 
