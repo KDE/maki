@@ -1,0 +1,89 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the maki package.
+#
+# SPDX-FileCopyrightText: 2026 Yaron Shahrabani <sh.yaron@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: maki\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-11-29 08:02+0200\n"
+"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "צוות התרגום של KDE ישראל"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kde-l10n-he@kde.org"
+
+#: main.cpp:36
+#, kde-format
+msgctxt "@title"
+msgid "Maki"
+msgstr "Maki"
+
+#: main.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "Quick File Previewer"
+msgstr "מציג קבצים מהיר"
+
+#: main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maki contributors"
+msgstr "מתנדבי Maki"
+
+#: main.cpp:43
+#, kde-format
+msgctxt "@label"
+msgid "Creator"
+msgstr "יוצר"
+
+#: main.cpp:44
+#, kde-format
+msgctxt "@label"
+msgid "Author"
+msgstr "כותב"
+
+#: main.cpp:45
+#, kde-format
+msgctxt "@label"
+msgid "App Icon Design"
+msgstr "עיצוב סמל היישום"
+
+#: main.cpp:55
+#, kde-format
+msgid "Starts Maki in the background. Doesn't show a window"
+msgstr "הפעלת Maki ברקע. לא מציג חלון."
+
+#: main.cpp:56
+#, kde-format
+msgid "Shows a preview window for the specified file"
+msgstr "הצגת חלון תצוגה מקדימה לקובץ שנבחר"
+
+#: main.cpp:57
+#, kde-format
+msgid "Replaces the Maki process with a new one"
+msgstr "החלפת תהליך Maki באחד חדש"
+
+#: qml/DocumentPreview.qml:187
+#, kde-format
+msgid "Loading..."
+msgstr "בטעינה…"
+
+#: qml/HeaderBar.qml:37
+#, kde-format
+msgid "Open in %1"
+msgstr "פתיחה ב־%1"
