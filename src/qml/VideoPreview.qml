@@ -34,12 +34,8 @@ Item {
 
         property url currentURL: videoHandler ? videoHandler.videoUrl : ""
 
-        onCurrentURLChanged: {
-            loadFile(videoHandler ? videoHandler.videoUrl : "");
-        }
-
         onReady: {
-            loadFile(videoHandler ? videoHandler.videoUrl : "");
+            loadFile(currentURL);
         }
 
         onEofReachedChanged: {
@@ -69,6 +65,17 @@ Item {
             }
 
             root.resizeWindow(contentSize);
+            pause = false;
+        }
+
+        Connections {
+            target: root
+
+            function onVisibleChanged() {
+                if (root.visible) {
+                    videoPlayer.pause = false;
+                }
+            }
         }
 
         MouseArea {
