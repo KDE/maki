@@ -1,0 +1,90 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the maki package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maki\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"PO-Revision-Date: 2026-12-06 21:45+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: main.cpp:36
+#, kde-format
+msgctxt "@title"
+msgid "Maki"
+msgstr "Maki"
+
+#: main.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "Quick File Previewer"
+msgstr "Tezkor fayl körib çiqiş vositasi"
+
+#: main.cpp:40
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maki contributors"
+msgstr "Maki hissa qöşuvçilari"
+
+#: main.cpp:43
+#, kde-format
+msgctxt "@label"
+msgid "Creator"
+msgstr "Yaratuvçi"
+
+#: main.cpp:44
+#, kde-format
+msgctxt "@label"
+msgid "Author"
+msgstr "Muallif"
+
+#: main.cpp:45
+#, kde-format
+msgctxt "@label"
+msgid "App Icon Design"
+msgstr "Ilova nişonçasi dizayni"
+
+#: main.cpp:55
+#, kde-format
+msgid "Starts Maki in the background. Doesn't show a window"
+msgstr "Makiʼni orqa fonda işga tuşiradi. Oynani körsatmaydi"
+
+#: main.cpp:56
+#, kde-format
+msgid "Shows a preview window for the specified file"
+msgstr "Körsatilgan fayl uçun oldindan köriş oynasini körsatadi"
+
+#: main.cpp:57
+#, kde-format
+msgid "Replaces the Maki process with a new one"
+msgstr "Maki jarayonini yangisi bilan almaştiradi"
+
+#: qml/DocumentPreview.qml:187
+#, kde-format
+msgid "Loading..."
+msgstr "Yuklanmoqda..."
+
+#: qml/HeaderBar.qml:37
+#, kde-format
+msgid "Open in %1"
+msgstr "%1 da oçiş"
