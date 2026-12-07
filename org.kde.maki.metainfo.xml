@@ -12,6 +12,7 @@
   <name xml:lang="ca">Maki</name>
   <name xml:lang="cs">Maki</name>
   <name xml:lang="es">Maki</name>
+  <name xml:lang="fi">Maki</name>
   <name xml:lang="he">Maki</name>
   <name xml:lang="ka">Maki</name>
   <name xml:lang="nl">Maki</name>
@@ -20,6 +21,7 @@
   <name xml:lang="sl">Maki</name>
   <name xml:lang="tr">Maki</name>
   <name xml:lang="uk">Maki</name>
+  <name xml:lang="uz">Maki</name>
   <name xml:lang="zh-CN">Maki 文件预览工具</name>
   <name xml:lang="zh-TW">Maki</name>
   <summary>Quick file previewer</summary>
@@ -27,6 +29,7 @@
   <summary xml:lang="ca">Previsualitzador ràpid de fitxers</summary>
   <summary xml:lang="cs">Rychlý náhled souborů</summary>
   <summary xml:lang="es">Vista previa rápida de archivos</summary>
+  <summary xml:lang="fi">Nopea tiedostoesikatselin</summary>
   <summary xml:lang="he">מציג קבצים מהיר</summary>
   <summary xml:lang="ka">ფაილების სწრაფი გადახედვის პროგრამა</summary>
   <summary xml:lang="nl">Snelle bestandsvoorbeeldweergave</summary>
@@ -35,6 +38,7 @@
   <summary xml:lang="sl">Hitri predoglednik datoteke</summary>
   <summary xml:lang="tr">Tez dosya ön izleyicisi</summary>
   <summary xml:lang="uk">Швидкий засіб перегляду вмісту файлів</summary>
+  <summary xml:lang="uz">Tezkor fayl körib çiqiş vositasi</summary>
   <summary xml:lang="zh-CN">快速文件预览工具</summary>
   <summary xml:lang="zh-TW">快速檔案預覽工具</summary>
   <description>
@@ -45,6 +49,7 @@
     <p xml:lang="ca">Previsualitza els fitxers i els obre a l'aplicació predeterminada si es desitja.</p>
     <p xml:lang="cs">Zobrazte náhled souborů a v případě potřeby je otevřete ve výchozí aplikaci.</p>
     <p xml:lang="es">Muestra una vista previa de los archivos y los abre en la aplicación predeterminada, si se solicita</p>
+    <p xml:lang="fi">Esikatsele tiedostoja ja avaa ne haluttaessa oletussovellukseen.</p>
     <p xml:lang="he">הצגה מקדימה של קבצים ופתיחתם ביישום ברירת המחדל אם בא לך.</p>
     <p xml:lang="ka">გადახედეთ ფაილებს და გახსენით ისინი ნაგულისხმევ პროგრამაში, თუ ეს გსურთ.</p>
     <p xml:lang="nl">Bekijk een voorbeeld van bestanden en open ze desgewenst in de standaardtoepassing.</p>
@@ -53,6 +58,7 @@
     <p xml:lang="sl">Predoglejte si datoteke in jih po želji odprite v privzeti aplikaciji.</p>
     <p xml:lang="tr">Dosyaları ön izleyin ve istenirse onları varsayılan uygulama ile açın.</p>
     <p xml:lang="uk">Попередній перегляд вмісту файлів і відкриття файлів у типовій програмі, якщо потрібно.</p>
+    <p xml:lang="uz">Fayllarni oldindan köring va istasangiz, standart ilovada oçing.</p>
     <p xml:lang="zh-CN">预览文件和按需使用默认应用打开文件。</p>
     <p xml:lang="zh-TW">預覽檔案，需要時在預設應用程式開啟。</p>
   </description>
@@ -73,6 +79,7 @@
       <caption xml:lang="ca">El Maki previsualitzant una imatge per al Dolphin</caption>
       <caption xml:lang="cs">Maki vytváří náhled obrázku pro Dolphin</caption>
       <caption xml:lang="es">Maki mostrando una vista previa para Dolphin</caption>
+      <caption xml:lang="fi">Maki esikatselemassa kuvaa Dolphinille</caption>
       <caption xml:lang="he">תצוגה מקדימה של תמונה עם Maki עבור Dolphin</caption>
       <caption xml:lang="ka">Maki - გამოსახულებების გადახედვის პროგრამა Dolphin-ისთვის</caption>
       <caption xml:lang="nl">Maki bekijkt een voorvertoning van een afbeelding voor Dolphin</caption>
@@ -81,6 +88,7 @@
       <caption xml:lang="sl">Maki prikazuje predogled slike za Dolphin</caption>
       <caption xml:lang="tr">Maki, Dolphin için bir görseli ön izletiyor</caption>
       <caption xml:lang="uk">Попередній перегляд зображення у Maki для Dolphin</caption>
+      <caption xml:lang="uz">Maki Dolphin uçun rasmni oldindan körsatmoqda</caption>
       <caption xml:lang="zh-CN">Maki 正在为 Dolphin 文件管理器显示图像预览</caption>
       <caption xml:lang="zh-TW">Maki 正在為 Dolphin 預覽一張影像</caption>
     </screenshot>
