@@ -20,6 +20,10 @@
   <name xml:lang="pt-BR">Maki</name>
   <name xml:lang="ru">Maki</name>
   <name xml:lang="sl">Maki</name>
+  <name xml:lang="sr">Maki</name>
+  <name xml:lang="sr-Latn">Maki</name>
+  <name xml:lang="sr-ijekavian">Maki</name>
+  <name xml:lang="sr-ijekavianlatin">Maki</name>
   <name xml:lang="tr">Maki</name>
   <name xml:lang="uk">Maki</name>
   <name xml:lang="uz">Maki</name>
@@ -38,6 +42,10 @@
   <summary xml:lang="pt-BR">Visualizador rápido de arquivos</summary>
   <summary xml:lang="ru">Быстрый просмотр файлов</summary>
   <summary xml:lang="sl">Hitri predoglednik datoteke</summary>
+  <summary xml:lang="sr">Брзи приказивач фајлова</summary>
+  <summary xml:lang="sr-Latn">Brzi prikazivač fajlova</summary>
+  <summary xml:lang="sr-ijekavian">Брзи приказивач фајлова</summary>
+  <summary xml:lang="sr-ijekavianlatin">Brzi prikazivač fajlova</summary>
   <summary xml:lang="tr">Tez dosya ön izleyicisi</summary>
   <summary xml:lang="uk">Швидкий засіб перегляду вмісту файлів</summary>
   <summary xml:lang="uz">Tezkor fayl körib çiqiş vositasi</summary>
@@ -59,6 +67,10 @@
     <p xml:lang="pt-BR">Visualize arquivos e, se desejar, abra-os no aplicativo padrão.</p>
     <p xml:lang="ru">Предварительный просмотр файлов с возможностью открыть их в приложении по умолчанию.</p>
     <p xml:lang="sl">Predoglejte si datoteke in jih po želji odprite v privzeti aplikaciji.</p>
+    <p xml:lang="sr">Прегледајте фајлове и по жељи их отворите у подразумеваном програму.</p>
+    <p xml:lang="sr-Latn">Pregledajte fajlove i po želji ih otvorite u podrazumevanom programu.</p>
+    <p xml:lang="sr-ijekavian">Прегледајте фајлове и по жељи их отворите у подразумијеваном програму.</p>
+    <p xml:lang="sr-ijekavianlatin">Pregledajte fajlove i po želji ih otvorite u podrazumijevanom programu.</p>
     <p xml:lang="tr">Dosyaları ön izleyin ve istenirse onları varsayılan uygulama ile açın.</p>
     <p xml:lang="uk">Попередній перегляд вмісту файлів і відкриття файлів у типовій програмі, якщо потрібно.</p>
     <p xml:lang="uz">Fayllarni oldindan köring va istasangiz, standart ilovada oçing.</p>
@@ -90,6 +102,10 @@
       <caption xml:lang="pt-BR">Maki visualizando uma imagem para o Dolphin</caption>
       <caption xml:lang="ru">Maki: просмотр изображения из Dolphin</caption>
       <caption xml:lang="sl">Maki prikazuje predogled slike za Dolphin</caption>
+      <caption xml:lang="sr">Maki приказује преглед слике за Делфин</caption>
+      <caption xml:lang="sr-Latn">Maki prikazuje pregled slike za Dolphin</caption>
+      <caption xml:lang="sr-ijekavian">Maki приказује преглед слике за Делфин</caption>
+      <caption xml:lang="sr-ijekavianlatin">Maki prikazuje pregled slike za Dolphin</caption>
       <caption xml:lang="tr">Maki, Dolphin için bir görseli ön izletiyor</caption>
       <caption xml:lang="uk">Попередній перегляд зображення у Maki для Dolphin</caption>
       <caption xml:lang="uz">Maki Dolphin uçun rasmni oldindan körsatmoqda</caption>
