@@ -16,6 +16,7 @@
   <name xml:lang="he">Maki</name>
   <name xml:lang="it">Maki</name>
   <name xml:lang="ka">Maki</name>
+  <name xml:lang="lv">Maki</name>
   <name xml:lang="nl">Maki</name>
   <name xml:lang="pt-BR">Maki</name>
   <name xml:lang="ru">Maki</name>
@@ -38,6 +39,7 @@
   <summary xml:lang="he">מציג קבצים מהיר</summary>
   <summary xml:lang="it">Visualizzatore rapido di anteprime</summary>
   <summary xml:lang="ka">ფაილების სწრაფი გადახედვის პროგრამა</summary>
+  <summary xml:lang="lv">Ātrs datņu priekšskatītājs</summary>
   <summary xml:lang="nl">Snelle bestandsvoorbeeldweergave</summary>
   <summary xml:lang="pt-BR">Visualizador rápido de arquivos</summary>
   <summary xml:lang="ru">Быстрый просмотр файлов</summary>
@@ -63,6 +65,7 @@
     <p xml:lang="he">הצגה מקדימה של קבצים ופתיחתם ביישום ברירת המחדל אם בא לך.</p>
     <p xml:lang="it">Visualizza le anteprime dei file e li apre nell'applicazione predefinita, se richiesto.</p>
     <p xml:lang="ka">გადახედეთ ფაილებს და გახსენით ისინი ნაგულისხმევ პროგრამაში, თუ ეს გსურთ.</p>
+    <p xml:lang="lv">Priekšskatiet datnes un, ja vēlaties, atveriet tās noklusējuma lietotnē.</p>
     <p xml:lang="nl">Bekijk een voorbeeld van bestanden en open ze desgewenst in de standaardtoepassing.</p>
     <p xml:lang="pt-BR">Visualize arquivos e, se desejar, abra-os no aplicativo padrão.</p>
     <p xml:lang="ru">Предварительный просмотр файлов с возможностью открыть их в приложении по умолчанию.</p>
@@ -98,6 +101,7 @@
       <caption xml:lang="he">תצוגה מקדימה של תמונה עם Maki עבור Dolphin</caption>
       <caption xml:lang="it">Maki che esegue l'anteprima di un'immagine per Dolphin</caption>
       <caption xml:lang="ka">Maki - გამოსახულებების გადახედვის პროგრამა Dolphin-ისთვის</caption>
+      <caption xml:lang="lv">Maki priekšskata attēlu no Dolphin</caption>
       <caption xml:lang="nl">Maki bekijkt een voorvertoning van een afbeelding voor Dolphin</caption>
       <caption xml:lang="pt-BR">Maki visualizando uma imagem para o Dolphin</caption>
       <caption xml:lang="ru">Maki: просмотр изображения из Dolphin</caption>
